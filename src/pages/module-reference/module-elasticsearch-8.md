@@ -7,7 +7,7 @@ description: N/A
 
 <InlineAlert variant="warning" slots="text" />
 
-The Magento_Elasticsearch8 module is removed in Adobe Commerce and Magento Open Source 2.4.10. This page applies to 2.4.9 and earlier. For 2.4.10 and later, use [Magento_OpenSearch](/module-reference/module-open-search.md). See [Migrate from Elasticsearch to OpenSearch](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade/prepare/opensearch-migration).
+The Magento_Elasticsearch8 module is removed in Adobe Commerce and Magento Open Source 2.4.10. This page applies to 2.4.9 and earlier. For 2.4.10 and later, use [Magento_OpenSearch](/module-reference/module-open-search.md). See [Migrate from Elasticsearch to OpenSearch](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade-guide/prepare/opensearch-migration).
 
 This module allows using the Elasticsearch engine 8.x version for the product searching capabilities.
 

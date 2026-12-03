@@ -34,7 +34,7 @@ Before upgrading an installation configured for Elasticsearch:
 1. Remove `Magento_Elasticsearch8` from the module configuration in `app/etc/config.php`.
 1. After upgrading, reindex catalog search and verify storefront search.
 
-See [Migrate from Elasticsearch to OpenSearch](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade/prepare/opensearch-migration).
+See [Migrate from Elasticsearch to OpenSearch](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade-guide/prepare/opensearch-migration).
 
 The following modules are affected by this change:
 
