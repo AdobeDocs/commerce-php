@@ -14,6 +14,10 @@ Before disabling or uninstalling this module, note that the following modules de
 - Magento_Elasticsearch
 - Magento_Elasticsearch8
 
+<InlineAlert variant="info" slots="text" />
+
+In 2.4.10 and later, Magento_Elasticsearch8 is removed and Magento_OpenSearch depends on this module.
+
 For information about module installation, see [Enable or disable modules](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/tutorials/manage-modules).
 
 ## Extensibility
