@@ -5,6 +5,10 @@ description: N/A
 
 # Magento_Elasticsearch module
 
+<InlineAlert variant="info" slots="text" />
+
+In 2.4.10 and later, this module no longer registers an Elasticsearch search engine. It provides shared search adapters, field mapping, and indexing logic used by Magento_OpenSearch. See [Backward-incompatible changes](/development/backward-incompatible-changes/index.md#elasticsearch-support-removed).
+
 This module allows using the Elasticsearch engine for the product searching capabilities.
 It provides logic used by other modules implementing newer versions of Elasticsearch.
 This module by itself only adds support for Elasticsearch v7 and v8.
