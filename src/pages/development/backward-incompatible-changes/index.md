@@ -13,7 +13,7 @@ This page highlights backward-incompatible changes between Adobe Commerce and Ma
 
 The following major backward-incompatible changes were introduced in the 2.4.10 Adobe Commerce and Magento Open Source releases:
 
-* Elasticsearch support removed
+* Removed support for Elasticsearch
 
 ### Elasticsearch support removed
 
