@@ -9,6 +9,39 @@ keywords:
 
 This page highlights backward-incompatible changes between Adobe Commerce and Magento Open Source releases that have a major impact and require detailed explanation and special instructions to ensure third-party modules continue working. High-level reference information for all backward-incompatible changes in each release is documented in the [reference](reference.md) section.
 
+## 2.4.10
+
+The following major backward-incompatible changes were introduced in the 2.4.10 Adobe Commerce and Magento Open Source releases:
+
+* Removed support for Elasticsearch
+
+### Elasticsearch support removed
+
+Adobe Commerce and Magento Open Source 2.4.10 support only OpenSearch as the catalog search engine. Elasticsearch is not supported.
+
+**Impact:**
+
+* The `Magento_Elasticsearch8` module and the `elasticsearch/elasticsearch` PHP client dependency are removed.
+* The `Magento_Elasticsearch` module remains a base module that provides shared search adapters, field mapping, and indexing logic for `Magento_OpenSearch`. It no longer registers an Elasticsearch search engine.
+* The `--elasticsearch-*` options are removed from the `setup:install` command. Use `--search-engine=opensearch` with the `--opensearch-*` options.
+* Custom extensions that depend on `Magento_Elasticsearch8` or on Elasticsearch client classes, and optional Monolog Elasticsearch handlers, must be migrated separately.
+
+**Action required:**
+
+Before upgrading an installation configured for Elasticsearch:
+
+1. Set `catalog/search/engine` to `opensearch` and configure the `catalog/search/opensearch_*` settings for a running OpenSearch service. Check all scopes in `core_config_data`, deployment configuration, environment templates, and CI configuration.
+1. Remove `Magento_Elasticsearch8` from the module configuration in `app/etc/config.php`.
+1. After upgrading, reindex catalog search and verify storefront search.
+
+See [Migrate from Elasticsearch to OpenSearch](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade-guide/prepare/opensearch-migration).
+
+The following modules are affected by this change:
+
+* [Magento_Elasticsearch](/module-reference/module-elasticsearch.md)
+* Magento_Elasticsearch8
+* [Magento_OpenSearch](/module-reference/module-open-search.md)
+
 ## 2.4.9
 
 The following major backward-incompatible changes were introduced in the 2.4.9 Adobe Commerce and Magento Open Source releases:
