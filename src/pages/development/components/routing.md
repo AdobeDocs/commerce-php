@@ -395,7 +395,7 @@ class Router implements RouterInterface
                 'second_param' => 'second_value'
             ]);
 
-            return $this->actionFactory->create(Forward::class, ['request' => $request]);
+            return $this->actionFactory->create(Forward::class);
         }
 
         return null;
